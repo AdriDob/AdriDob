@@ -1,6 +1,6 @@
 # Hi, I'm Adriel 👋
 
-**Junior Software Developer | Python Automation | Backend Systems | API Security**  
+**Experienced Software Developer | Python Automation | Backend Systems | API Security**  
 Buenos Aires, Argentina
 
 I build practical software focused on automation, backend services, API integrations, and application-security workflows. My public work is primarily independent project development, with an emphasis on clear architecture, reproducible tests, and honest documentation.
